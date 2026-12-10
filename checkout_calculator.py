@@ -32,3 +32,11 @@ print("Tax Amount:", tax_amount)
 print("Final Total:", final_total)
 print( " free REUSABLE BAG:", "Yes" if get_free_bag else "No")
 print("Membership Discount Applied:", get_discount )
+
+starting_stock = 50
+reaining_stock = starting_stock - quantity
+need_to_restock = reaining_stock < 10
+ready_for_next_customer = reaining_stock > 0 and is_store_open
+print("Remaining Stock:", reaining_stock)
+print("Need to Restock:", need_to_restock)
+print("Ready for Next Customer:", ready_for_next_customer)
