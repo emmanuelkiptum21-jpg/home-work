@@ -48,7 +48,7 @@ def check_item_details(self, item_id):
 my_inventory = Inventory()
 
 # 1. Add items
-my_inventory.add_item(101, "Laptop", 10, 50000)
+
 my_inventory.add_item(102, "Mouse", 25, 800)
 my_inventory.add_item(103, "Keyboard", 15, 1500)
 
