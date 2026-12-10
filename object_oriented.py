@@ -52,3 +52,32 @@ class Restaurant:
             print(f"Table {table}:")
             for item in items:
                 print(f"  {item} - Ksh {self.menu_items[item]}")
+
+# Create a restaurant object
+my_restaurant = Restaurant()
+
+# 1. Add items to the menu
+my_restaurant.add_item_to_menu("Ugali", 100)
+my_restaurant.add_item_to_menu("Chicken", 350)
+my_restaurant.add_item_to_menu("Chips", 150)
+my_restaurant.add_item_to_menu("Chapati", 50)
+my_restaurant.add_item_to_menu("Tea", 30)
+
+# 2. Make table reservations
+my_restaurant.book_tables(1, "John")
+my_restaurant.book_tables(2, "Mary")
+my_restaurant.book_tables(3, "Peter")
+
+# 3. Take customer orders
+my_restaurant.customer_order(1, ["Ugali", "Chicken"])
+my_restaurant.customer_order(2, ["Tea", "Chapati"])
+my_restaurant.customer_order(3, ["Chips", "Chicken"])
+
+# 4. Print the menu
+my_restaurant.print_menu()
+
+# 5. Print table reservations
+my_restaurant.print_table_reservations()
+
+# 6. Print customer orders
+my_restaurant.print_customer_orders()
